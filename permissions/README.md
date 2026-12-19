@@ -1,4 +1,4 @@
-# Permissions
 
-This directory contains Bash scripts that introduce basic shell commands and Linux navigation.
+# 0x01. Shell, permissions
 
+This directory contains scripts related to Linux file permissions and user management.
